@@ -251,7 +251,7 @@ public class MainActivity extends Activity {
                 new LinearLayout.LayoutParams(-1, 0, 1));
 
         TextView footer = text(
-                "Версия 1.5  |  Автор: remzonakrd",
+                "Версия 1.6  |  Автор: remzonakrd",
                 13, MUTED, false);
 
         footer.setGravity(Gravity.CENTER);
