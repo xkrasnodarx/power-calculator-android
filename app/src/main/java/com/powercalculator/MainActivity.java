@@ -380,6 +380,7 @@ public class MainActivity extends Activity {
         EditText voltage = field("Напряжение (В)");
         EditText power = field("Активная мощность (Вт)");
         EditText cos = field("Коэффициент мощности cos φ");
+        cos.setText("0.90");
 
         TextView answer = result();
         Button calculate = button("РАССЧИТАТЬ АМПЕРЫ");
@@ -387,6 +388,9 @@ public class MainActivity extends Activity {
         card1.addView(voltage);
         card1.addView(power);
         card1.addView(cos);
+        TextView cosHint1 = text("Если cos φ неизвестен, можно оставить 0,90.", 12, MUTED, false);
+        cosHint1.setPadding(dp(2), 0, dp(2), dp(8));
+        card1.addView(cosHint1);
         card1.addView(calculate);
         card1.addView(answer);
 
@@ -425,6 +429,7 @@ public class MainActivity extends Activity {
         EditText voltage2 = field("Напряжение (В)");
         EditText current = field("Ток (А)");
         EditText cos2 = field("Коэффициент мощности cos φ");
+        cos2.setText("0.90");
 
         TextView answer2 = result();
         Button calculate2 = button("РАССЧИТАТЬ ВАТТЫ");
@@ -432,6 +437,9 @@ public class MainActivity extends Activity {
         card2.addView(voltage2);
         card2.addView(current);
         card2.addView(cos2);
+        TextView cosHint2 = text("Если cos φ неизвестен, можно оставить 0,90.", 12, MUTED, false);
+        cosHint2.setPadding(dp(2), 0, dp(2), dp(8));
+        card2.addView(cosHint2);
         card2.addView(calculate2);
         card2.addView(answer2);
 
